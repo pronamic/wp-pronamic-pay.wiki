@@ -1,3 +1,3 @@
 * BuddyPress
-** http://buddypress.org/
+    http://buddypress.org/
 * 
