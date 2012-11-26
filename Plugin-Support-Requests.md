@@ -1,3 +1,2 @@
-* BuddyPress
-    http://buddypress.org/
+* BuddyPress » http://buddypress.org/
 * 
