@@ -1,2 +1,0 @@
-* BuddyPress » http://buddypress.org/
-* 
