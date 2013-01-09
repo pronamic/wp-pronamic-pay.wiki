@@ -15,7 +15,7 @@ http://domainname.tld/?trxid=1234567890&ec=1234567890
 
 http://domainname.tld/?SHASIGN=1234567890
 
-do_action( 'pronamic_ideal_internetkassa_return_raw', $_GET );
+`do_action( 'pronamic_ideal_internetkassa_return_raw', $_GET );`
 
 ## Mollie
 
@@ -34,4 +34,4 @@ http://domainname.tld/?transaction_id=1234567890
 
 http://domainname.tld/
 
-do_action( 'pronamic_ideal_omnikassa_return_raw', $data, $seal );
+`do_action( 'pronamic_ideal_omnikassa_return_raw', $data, $seal );`
