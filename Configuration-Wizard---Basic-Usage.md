@@ -8,9 +8,9 @@ To ensure that you are not causing unnecessary overhead. There is a preferred ho
 
 To register a new wizard, hook into the action 'register_wizard'. 
 
-`
+```php
 add_action( 'register_wizard', 'prefix_register_wizard' );
-` 
+```
 
 ### Create Wizard
 Inside your callback function from `register_wizard` action, you would do something similar to the following:
