@@ -37,7 +37,7 @@ $first_step = $basic_wizard->add_step( 'First Step' );
 
 The only parameter into the above method is the title for that step. This will be used in the displaying of the wizard, so also please make this translatable.
 
-The above method will return an instance of `Pronamic_WordPress_ConfigurationWizard_Step` in which you will be adding the specific settings to.
+The above method will return an instance of [Pronamic_WordPress_ConfiguationWizard_Step](https://github.com/pronamic/wp-pronamic-ideal/blob/feature/configurationWizard/classes/Pronamic/WordPress/ConfigurationWizard/Step.php) in which you will be adding the specific settings to.
 
 #### Add Settings
 
