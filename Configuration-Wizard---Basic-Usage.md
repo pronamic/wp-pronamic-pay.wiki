@@ -43,7 +43,7 @@ The above method will return an instance of [Pronamic_WordPress_ConfiguationWiza
 
 The returned value from the `add_step()` method gives you access to 1 main new method, `add_setting`.  This method requires an instance of `Pronamic_WordPress_ConfigurationWizard_Field_Field`.
 
-`Pronamic_WordPress_ConfigurationWizard_Field_Field` is an abstract class in which other classes have extended.  The full list of current Fields with the Pronamic iDeal Plugin can be found here. [link]
+[Pronamic_WordPress_ConfigurationWizard_Field_Field](https://github.com/pronamic/wp-pronamic-ideal/blob/feature/configurationWizard/classes/Pronamic/WordPress/ConfigurationWizard/Field/Field.php) is an abstract class in which other classes have extended.  The full list of current Fields with the Pronamic iDeal Plugin can be found here. [link]
 
 To continue with an example, we will for now, just add a plain text field.
 
