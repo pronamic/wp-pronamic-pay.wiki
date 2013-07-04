@@ -31,7 +31,7 @@ Wizards have steps associated with them. These steps have the content and settin
 ```php
 <?php
 $first_step = $basic_wizard->add_step( 'First Step' );
-`
+```
 
 The only parameter into the above method is the title for that step. This will be used in the displaying of the wizard, so also please make this translatable.
 
