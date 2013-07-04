@@ -12,16 +12,15 @@ To register a new wizard, hook into the action 'register_wizard'.
 <?php
 
 add_action( 'register_wizard', 'prefix_register_wizard' );
-
-?>
 ```
 
 ### Create Wizard
 Inside your callback function from `register_wizard` action, you would do something similar to the following:
 
-`
+```php
+<?php
 $basic_wizard = new Pronamic_WordPress_ConfigurationWizard_Wizard( 'basic', 'Basic' );
-`
+```
 
 The first parameter is a unique name for this wizard and should aim not to collide with names from other people.  It is used purely for internal processes and would not be seen by the user.
 
@@ -29,7 +28,8 @@ The first parameter is a unique name for this wizard and should aim not to colli
 
 Wizards have steps associated with them. These steps have the content and settings associated with them.
 
-`
+```php
+<?php
 $first_step = $basic_wizard->add_step( 'First Step' );
 `
 
@@ -45,7 +45,8 @@ The returned value from the `add_step()` method gives you access to 1 main new m
 
 To continue with an example, we will for now, just add a plain text field.
 
-`
+```php
+<?php
 $first_step->add_setting( new Pronamic_WordPress_ConfigurationWizard_Field_Text( 'First Field', 'first_field_setting' );
 `
 
