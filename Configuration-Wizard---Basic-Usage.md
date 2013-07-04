@@ -9,7 +9,11 @@ To ensure that you are not causing unnecessary overhead. There is a preferred ho
 To register a new wizard, hook into the action 'register_wizard'. 
 
 ```php
+<?php
+
 add_action( 'register_wizard', 'prefix_register_wizard' );
+
+?>
 ```
 
 ### Create Wizard
