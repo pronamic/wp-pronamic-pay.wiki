@@ -1,7 +1,7 @@
 To register a new Wizard you are required to pass an instance of 
-`Pronamic_WordPress_ConfigurationWizard_Wizard`
+[Pronamic_WordPress_ConfigurationWizard_Wizard](https://github.com/pronamic/wp-pronamic-ideal/blob/feature/configurationWizard/classes/Pronamic/WordPress/ConfigurationWizard/Wizard.php)
 into the 
-`Pronamic_WordPress_ConfigurationWizard_Factory::register_wizard();`  method.
+[Pronamic_WordPress_ConfigurationWizard_Factory::register_wizard()](https://github.com/pronamic/wp-pronamic-ideal/blob/feature/configurationWizard/classes/Pronamic/WordPress/ConfigurationWizard/Factory.php#L7) method.
 
 ### Register Wizard
 To ensure that you are not causing unnecessary overhead. There is a preferred hook to register and create your wizards.
