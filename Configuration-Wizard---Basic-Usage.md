@@ -56,3 +56,15 @@ $first_step->add_setting( new Pronamic_WordPress_ConfigurationWizard_Field_Text(
 All Field classes that come with Pronamic iDeal require 2 parameters passed into the creation of the class. The first parameter is the label name. Used in the displaying of the actual input.  The second parameter is the option key you wish to save that setting to.
 
 _Fields can save ANYWHERE if you write your own classes. Please see the 'Extend' page._
+
+#### Final Step
+
+Once you have added all the steps and settings you want. The final step is to register the wizard.
+
+```php
+<?php
+
+Pronamic_WordPress_ConfigurationWizard_Factory::register_wizard( $basic_wizard );
+```
+
+Now the wizard will show up in the Wizard page under the iDeal menu button.
