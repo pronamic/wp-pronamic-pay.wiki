@@ -46,7 +46,11 @@ The returned value from the `add_step()` method gives you access to 1 main new m
 To continue with an example, we will for now, just add a plain text field.
 
 ```php
+<?php
+
 $first_step->add_setting( new Pronamic_WordPress_ConfigurationWizard_Field_Text( 'First Field', 'first_field_setting' );
+
+?>
 ```
 
 All Field classes that come with Pronamic iDeal require 2 parameters passed into the creation of the class. The first parameter is the label name. Used in the displaying of the actual input.  The second parameter is the option key you wish to save that setting to.
