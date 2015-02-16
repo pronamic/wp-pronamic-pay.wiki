@@ -1,3 +1,16 @@
+## Tevolution
+
+**Author:** Templatic  
+**Author URL:** http://templatic.com/  
+**Plugin URL:** http://templatic.com/plugins/tevolution  
+**WordPress.org URL:** _not available_  
+**GitHub URL:** _not available_  
+**Trello card URL:** _not available_  
+**Version:** _unknown_  
+
+We currently can't find an download link for the Templatic plugin. We also think there are not very much users who need the iDEAL payment method for in this plugin. Therefor we must conclude that Pronamic currently can't add support for the "Templatic" plugin to the "Pronamic iDEAL" plugin.
+
+
 ## Paid Memberships Pro
 
 **Author:** Stranger Studios  
