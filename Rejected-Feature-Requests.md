@@ -1,3 +1,18 @@
+## WishList Member
+
+**Author:** WishList Products  
+**Author URL:** http://wishlistproducts.com/
+**Plugin URL:** http://member.wishlistproducts.com/
+**WordPress.org URL:** _not available_  
+**GitHub URL:** _not available_  
+**Trello card URL:** _not available_  
+**Version:** _unknown_  
+
+The WishList Member plugin code is encrypted and protected from any modifications. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+http://devwp.eu/5-things-i-dont-like-about-wishlist-member/
+
+
 ## Tevolution
 
 **Author:** Templatic  
