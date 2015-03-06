@@ -1,8 +1,8 @@
 ## WishList Member
 
 **Author:** WishList Products  
-**Author URL:** http://wishlistproducts.com/
-**Plugin URL:** http://member.wishlistproducts.com/
+**Author URL:** http://wishlistproducts.com/  
+**Plugin URL:** http://member.wishlistproducts.com/  
 **WordPress.org URL:** _not available_  
 **GitHub URL:** _not available_  
 **Trello card URL:** _not available_  
