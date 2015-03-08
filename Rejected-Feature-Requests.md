@@ -1,3 +1,16 @@
+## Simple Membership
+
+**Author:** smp7, wp.insider  
+**Author URL:** https://simple-membership-plugin.com/  
+**Plugin URL:** https://simple-membership-plugin.com/  
+**WordPress.org URL:** https://wordpress.org/plugins/simple-membership/  
+**GitHub URL:** https://github.com/wp-plugins/simple-membership  
+**Trello card URL:** _not available_  
+**Version:** 2.1.1  
+
+The "Simple Membership" currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal and uses the PayPal subscriptions system for recurring payments. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+
 ## WishList Member
 
 **Author:** WishList Products  
@@ -8,7 +21,7 @@
 **Trello card URL:** _not available_  
 **Version:** _unknown_  
 
-The WishList Member plugin code is encrypted and protected from any modifications. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+The "WishList Member" plugin code is encrypted and protected from any modifications. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
 http://devwp.eu/5-things-i-dont-like-about-wishlist-member/
 
@@ -23,7 +36,7 @@ http://devwp.eu/5-things-i-dont-like-about-wishlist-member/
 **Trello card URL:** _not available_  
 **Version:** _unknown_  
 
-We currently can't find an download link for the Templatic plugin. We also think there are not very much users who need the iDEAL payment method for in this plugin. Therefor we must conclude that Pronamic currently can't add support for the "Templatic" plugin to the "Pronamic iDEAL" plugin.
+We currently can't find an download link for the Templatic plugin. We also think there are not very much users who need the iDEAL payment method for in this plugin. Therefore we must conclude that Pronamic currently can't add support for the "Templatic" plugin to the "Pronamic iDEAL" plugin.
 
 
 ## Paid Memberships Pro
