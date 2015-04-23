@@ -1,3 +1,16 @@
+## PennyTheme
+
+**Author:** sitemile.com  
+**Author URL:** http://sitemile.com/  
+**Theme URL:** http://sitemile.com/products/wordpress-penny-auction-theme/  
+**WordPress.org URL:** _not available_  
+**GitHub URL:** _not available_  
+**Trello card URL:** _not available_  
+**Version:** 1.3.2  
+
+The "PennyTheme" currently doesn't have a system to add extra gateways. The theme has built in support for PayPal. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+
 ## Simple Membership
 
 **Author:** smp7, wp.insider  
