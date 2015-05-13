@@ -10,12 +10,12 @@
 
 The IgnitionDeck Framework plugin allows you to handle your e-commerce orders/payments by different plugins. More information about this can be found on the IgnitionDeck Plugin (Framework) documentation page [Choosing Your Commerce Platform](http://ignitiondeck.com/id/documentation/ignitiondeck-framework-docs/choosing-your-commerce-platform/). Below you find the available commerce platforms supported by IgnitionDeck.
 
-| Platform              | Supported |
-|-----------------------|-----------|
-| IgnitionDeck Commerce |           |
-| WooCommerce           |           |
-|                       |           |
-| Legacy IgnitionDeck   |           |
+| Platform               | Supported |
+|------------------------|-----------|
+| IgnitionDeck Commerce  | ✗         |
+| WooCommerce            | ✓         |
+| Easy Digital Downloads | ✓         |
+| Legacy IgnitionDeck    | ✗         |
 
 
 ## PennyTheme
