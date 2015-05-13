@@ -32,19 +32,19 @@ The "IgnitionDeck Commerce" plugin currently doesn't have a system to add extra 
 
 | Gateway               | GitHub                     |
 |-----------------------|----------------------------|
-| PayPal                | [idcommerce_paypal]        |
-| Stripe                | [idcommerce_stripe]        |
-| Balanced              | [idcommerce_balanced]      |
-| First Data            | [idcommerce_first_data]    |
-| Coinbase              | [idcommerce_coinbase]      |
-| Authorize.Net         | [idcommerce_authorize_net] |
+| PayPal                | [GitHub] [1]               |
+| Stripe                | [GitHub] [2]               |
+| Balanced              | [GitHub] [3]               |
+| First Data            | [GitHub] [4]               |
+| Coinbase              | [GitHub] [5]               |
+| Authorize.Net         | [GitHub] [6]               |
 
-[idcommerce_paypal]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L27-L112  "GitHub"
-[idcommerce_stripe]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L113-L155  "GitHub"
-[idcommerce_balanced]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L156-L187  "GitHub"
-[idcommerce_first_data]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L188-L213  "GitHub"
-[idcommerce_coinbase]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L214-L241  "GitHub"
-[idcommerce_authorize_net]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L242-L258  "GitHub"
+  [1]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L27-L112
+  [2]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L113-L155
+  [3]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L156-L187
+  [4]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L188-L213
+  [5]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L214-L241
+  [6]: https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php#L242-L258
 
 
 ## PennyTheme
