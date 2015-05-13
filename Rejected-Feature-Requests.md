@@ -1,3 +1,23 @@
+## IgnitionDeck Framework
+
+**Author:** Virtuous Giant  
+**Author URL:** http://virtuousgiant.com/  
+**Plugin URL:** http://ignitiondeck.com/id/  
+**WordPress.org URL:** _not available_  
+**GitHub URL:** https://github.com/ignitiondeck/ignitiondeck  
+**Trello card URL:** _not available_  
+**Version:** 1.1.8  
+
+The IgnitionDeck Framework plugin allows you to handle your e-commerce orders/payments by different plugins. More information about this can be found on the IgnitionDeck Plugin (Framework) documentation page [Choosing Your Commerce Platform](http://ignitiondeck.com/id/documentation/ignitiondeck-framework-docs/choosing-your-commerce-platform/). Below you find the available commerce platforms supported by IgnitionDeck.
+
+| Platform              | Supported |
+|-----------------------|-----------|
+| IgnitionDeck Commerce |           |
+| WooCommerce           |           |
+|                       |           |
+| Legacy IgnitionDeck   |           |
+
+
 ## PennyTheme
 
 **Author:** sitemile.com  
