@@ -28,7 +28,10 @@ The IgnitionDeck Framework plugin allows you to handle your e-commerce orders/pa
 **Trello card URL:** _not available_  
 **Version:** 1.5.6  
 
-The "IgnitionDeck Commerce" plugin currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal, Stripe, Balanced, First Data, Coinbase and Authorize.Net. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+The "IgnitionDeck Commerce" plugin currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal, Stripe, Balanced, First Data, Coinbase and Authorize.Net. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin. Below a few links to related code:
+
+* https://github.com/ignitiondeck/idcommerce/blob/1.5.6/templates/admin/_gatewaySettings.php
+* https://github.com/ignitiondeck/idcommerce/blob/1.5.6/js/idcommerce.js
 
 | Gateway               | GitHub                     |
 |-----------------------|----------------------------|
