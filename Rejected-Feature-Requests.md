@@ -1,3 +1,16 @@
+## Ultimate Member
+
+**Author:** Ultimate Member  
+**Author URL:** https://ultimatemember.com/  
+**Plugin URL:** https://ultimatemember.com/  
+**WordPress.org URL:** https://wordpress.org/plugins/ultimate-member/  
+**GitHub URL:** https://github.com/wp-plugins/ultimate-member  
+**Trello card URL:** _not available_  
+**Version:** 1.3.15  
+
+The Ultimate Member plugin doesn't have an payment system. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+
 ## IgnitionDeck Framework
 
 **Author:** Virtuous Giant  
