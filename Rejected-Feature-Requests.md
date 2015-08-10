@@ -1,3 +1,18 @@
+## MemberMouse
+
+**Author:** MemberMouse, LLC  
+**Author URL:** http://membermouse.com/  
+**Plugin URL:** http://membermouse.com/  
+**WordPress.org URL:** _not available_  
+**GitHub URL:** _not available_  
+**Trello card URL:** _not available_  
+**Version:** 2.2.3  
+
+The "MemberMouse" plugin code is not public available. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+https://twitter.com/remcotolsma/status/630659622551056384
+
+
 ## Give
 
 **Author:** WordImpress  
