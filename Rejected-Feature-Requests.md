@@ -7,6 +7,7 @@
 **GitHub URL:** _not available_  
 **Trello card URL:** _not available_  
 **Version:** 2.2.3  
+**Date:** 2015-08-10  
 
 The "MemberMouse" plugin code is not public available. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
@@ -22,6 +23,7 @@ https://twitter.com/remcotolsma/status/630659622551056384
 **GitHub URL:** https://github.com/WordImpress/Give  
 **Trello card URL:** _not available_  
 **Version:** 1.1  
+**Date:** 2015-08-05  
 
 The Pronamic iDEAL plugin has a similar system like Give for payment forms. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
@@ -35,6 +37,7 @@ The Pronamic iDEAL plugin has a similar system like Give for payment forms. Ther
 **GitHub URL:** https://github.com/wp-plugins/ultimate-member  
 **Trello card URL:** _not available_  
 **Version:** 1.3.15  
+**Date:** 2015-08-05  
 
 The Ultimate Member plugin doesn't have an payment system. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin. You could however use the [Ultimate Member extension for WooCommerce](https://ultimatemember.com/extensions/woocommerce/).
 
@@ -48,6 +51,7 @@ The Ultimate Member plugin doesn't have an payment system. Therefore we decided 
 **GitHub URL:** https://github.com/ignitiondeck/ignitiondeck  
 **Trello card URL:** _not available_  
 **Version:** 1.1.8  
+**Date:** 2015-05-13  
 
 The IgnitionDeck Framework plugin allows you to handle your e-commerce orders/payments by different plugins. More information about this can be found on the IgnitionDeck Plugin (Framework) documentation page [Choosing Your Commerce Platform](http://ignitiondeck.com/id/documentation/ignitiondeck-framework-docs/choosing-your-commerce-platform/). Below you find the available commerce platforms supported by IgnitionDeck.
 
@@ -68,6 +72,7 @@ The IgnitionDeck Framework plugin allows you to handle your e-commerce orders/pa
 **GitHub URL:** https://github.com/ignitiondeck/idcommerce  
 **Trello card URL:** _not available_  
 **Version:** 1.5.6  
+**Date:** 2015-05-13  
 
 The "IgnitionDeck Commerce" plugin currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal, Stripe, Balanced, First Data, Coinbase and Authorize.Net. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin. Below a few links to related code:
 
@@ -100,6 +105,7 @@ The "IgnitionDeck Commerce" plugin currently doesn't have a system to add extra 
 **GitHub URL:** _not available_  
 **Trello card URL:** _not available_  
 **Version:** 1.3.2  
+**Date:** 2015-04-23  
 
 The "PennyTheme" theme currently doesn't have a system to add extra gateways. The theme has built in support for PayPal. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
@@ -113,6 +119,7 @@ The "PennyTheme" theme currently doesn't have a system to add extra gateways. Th
 **GitHub URL:** https://github.com/wp-plugins/simple-membership  
 **Trello card URL:** _not available_  
 **Version:** 2.1.1  
+**Date:** 2015-03-08  
 
 The "Simple Membership" currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal and uses the PayPal subscriptions system for recurring payments. There isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
@@ -126,6 +133,7 @@ The "Simple Membership" currently doesn't have a system to add extra gateways. T
 **GitHub URL:** _not available_  
 **Trello card URL:** _not available_  
 **Version:** _unknown_  
+**Date:** 2015-03-06  
 
 The "WishList Member" plugin code is encrypted and protected from any modifications. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
 
@@ -141,6 +149,7 @@ http://devwp.eu/5-things-i-dont-like-about-wishlist-member/
 **GitHub URL:** _not available_  
 **Trello card URL:** _not available_  
 **Version:** _unknown_  
+**Date:** 2015-02-16  
 
 We currently can't find an download link for the Templatic plugin. We also think there are not very much users who need the iDEAL payment method for in this plugin. Therefore we must conclude that Pronamic currently can't add support for the "Templatic" plugin to the "Pronamic iDEAL" plugin.
 
@@ -152,7 +161,8 @@ We currently can't find an download link for the Templatic plugin. We also think
 **WordPress.org URL:** https://wordpress.org/plugins/paid-memberships-pro/  
 **GitHub URL:** https://github.com/strangerstudios/paid-memberships-pro  
 **Trello card URL:** https://trello.com/c/76dIXl8q  
-**Version:** 1.7.15.2
+**Version:** 1.7.15.2  
+**Date:** 2015-01-13  
 
 Several people have informed about support for the "Paid Memberships Pro" in the "Pronamic iDEAL" plugin. In response Pronamic explored the possibilities to support "Paid Memberships Pro" in the "Pronamic iDEAL" plugin. Unfortunately we must conclude that Pronamic currently can't add support for the "Paid Memberships Pro" plugin to the "Pronamic iDEAL" plugin.
 
