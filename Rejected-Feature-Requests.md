@@ -1,3 +1,17 @@
+## Booking Calendar
+
+**Author:** wpdevelop  
+**Author URL:** http://wpbookingcalendar.com/  
+**Plugin URL:** http://wpbookingcalendar.com/  
+**WordPress.org URL:** https://wordpress.org/plugins/booking/  
+**GitHub URL:** https://github.com/wp-plugins/booking  
+**Trello card URL:** _not available_  
+**Version:** 5.4.4  
+**Date:** 2015-10-26  
+
+The free version of "Booking Calendar" doesn't have support for online payment gateways. Therefor we have decided to not support the "Booking Calendar" plugin in the Pronamic iDEAL plugin. If someone can send us an copy of the Business edition we could investigate this further.
+
+
 ## MemberMouse
 
 **Author:** MemberMouse, LLC  
