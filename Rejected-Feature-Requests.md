@@ -1,3 +1,19 @@
+## Appointment Booking Calendar
+
+**Author:** CodePeople.net  
+**Author URL:** http://codepeople.net/  
+**Plugin URL:** http://wordpress.dwbooster.com/calendars/appointment-booking-calendar  
+**WordPress.org URL:** https://wordpress.org/plugins/appointment-booking-calendar/  
+**GitHub URL:** https://github.com/wp-plugins/appointment-booking-calendar  
+**Trello card URL:** _not available_  
+**Version:** 1.1.11  
+**Date:** 2015-11-02  
+
+The "Appointment Booking Calendar" currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal but there isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+https://github.com/wp-plugins/appointment-booking-calendar/blob/1.1.5/cpabc_appointments.php#L705-L914
+
+
 ## Booking Calendar
 
 **Author:** wpdevelop  
