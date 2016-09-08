@@ -202,3 +202,18 @@ We currently can't find an download link for the Templatic plugin. We also think
 
 * https://github.com/strangerstudios/paid-memberships-pro/blob/v1.7.8.2/adminpages/paymentsettings.php#L152-L171
 * https://github.com/strangerstudios/paid-memberships-pro/blob/v1.7.8.2/adminpages/orders.php#L443-L459
+
+## Pay Per View
+
+**Author:** WPMU Dev  
+**Author URL:** http://premium.wpmudev.org/  
+**WordPress.org URL:** _not available_  
+**GitHub URL:** https://github.com/wp-premium/pay-per-view  
+**Trello card URL:** _not available_  
+**Version:** 1.4.3  
+**Date:** 2016-09-08  
+
+The "Pay Per View" currently doesn't have a system to add extra gateways. The plugin has built in support for PayPal but there isn't an easy system to add an extra payment method like iDEAL. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
+
+* https://github.com/wp-premium/pay-per-view/blob/1.4.3/pay-per-view.php#L1092-L1110
+* https://github.com/wp-premium/pay-per-view/blob/1.4.3/pay-per-view.php#L863-L872
