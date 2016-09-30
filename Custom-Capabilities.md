@@ -2,7 +2,7 @@
 
 | WordPress                | Pronamic iDEAL              | Administrator | Other |
 |--------------------------|-----------------------------|---------------|-------|
-| `edit_post               | `edit_payment`              |               |       |
+| `edit_post`              | `edit_payment`              |               |       |
 | `read_post`              | `read_payment`              |
 | `delete_post`            | `delete_payment`            |
 | `edit_posts`             | `edit_payments`             |
