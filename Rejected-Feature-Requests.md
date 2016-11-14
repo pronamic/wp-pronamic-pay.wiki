@@ -44,20 +44,6 @@ The "MemberMouse" plugin code is not public available. Therefore we decided not 
 https://twitter.com/remcotolsma/status/630659622551056384
 
 
-## Give
-
-**Author:** WordImpress  
-**Author URL:** http://wordimpress.com/  
-**Plugin URL:** https://givewp.com/  
-**WordPress.org URL:** https://wordpress.org/plugins/give/  
-**GitHub URL:** https://github.com/WordImpress/Give  
-**Trello card URL:** _not available_  
-**Version:** 1.1  
-**Date:** 2015-08-05  
-
-The Pronamic iDEAL plugin has a similar system like Give for payment forms. Therefore we decided not to support this plugin in the Pronamic iDEAL plugin.
-
-
 ## Ultimate Member
 
 **Author:** Ultimate Member  
