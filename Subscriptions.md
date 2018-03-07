@@ -12,8 +12,20 @@ When the payment contains all the information to create a new subscription it wi
 
 # Step 3 - How to handle first payment status response?
 
-| Payment meta status   | Payment Post status   | » | Meta status  | Post Status |
-| --------------------- | --------------------- | - | ------------ | ----------- |
+| Payment meta status   | Payment post status   | » | Subscription meta status  | Subscription post status |
+| --------------------- | --------------------- | - | ------------------------ | ----------- |
+| `'Success'`           | `'payment_completed'` | » | 
+| `'Cancelled'`         | `'payment_cancelled'` | » | 
+| `'Expired'`           | `'payment_expired'`   | » | 
+| `'Failure'`           | `'payment_failed'`    | » | 
+| `'Open'`              | `'payment_pending'`   | » | 
+| `'Active'`            | ?                     | » | 
+| `'Completed'`         | ?                     | » | 
+
+# Step 4 - How to handle follow-up payments status response?
+
+| Payment meta status   | Payment post status   | » | Subscription meta status  | Subscription post status |
+| --------------------- | --------------------- | - | ------------------------ | ----------- |
 | `'Success'`           | `'payment_completed'` | » | 
 | `'Cancelled'`         | `'payment_cancelled'` | » | 
 | `'Expired'`           | `'payment_expired'`   | » | 
