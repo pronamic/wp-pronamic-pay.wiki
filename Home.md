@@ -19,3 +19,15 @@ Welcome to the [Pronamic Pay](https://wordpress.org/plugins/pronamic-ideal/) plu
 | s2Member | `s2member` |
 | WooCommerce | `woocommerce` |
 | WP eCommerce | `wp-e-commerce` |
+
+## Payment Status
+
+| Status | Value |
+| ------ | ----- |
+| (empty) | `unknown` |
+| Cancelled | `cancelled` |
+| Expired | `expired` |
+| Failure | `failure` |
+| Open | `open` |
+| Reserved | `reserved` |
+| Success | `success` |
