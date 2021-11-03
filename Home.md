@@ -31,3 +31,16 @@ Welcome to the [Pronamic Pay](https://wordpress.org/plugins/pronamic-ideal/) plu
 | Open | `open` |
 | Reserved | `reserved` |
 | Success | `success` |
+
+## Subscription Status
+
+| Status | Value |
+| ------ | ----- |
+| (empty) | `unknown` |
+| Active | `active` |
+| Cancelled | `cancelled` |
+| Completed | `completed` |
+| Expired | `expired` |
+| Failure | `failure` |
+| On Hold | `on_hold` |
+| Open | `open` |
